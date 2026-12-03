@@ -222,6 +222,13 @@ Known limitations and planned work:
 8. 120/144 Hz displays: the pacing code follows the monitor, but only a 60 Hz
    panel was available for testing.
 
+## How I built it
+
+I built Rugi with Claude Code. I chose the design, directed the work and
+reviewed every change. The claims in the docs are backed by what ships in the
+repo: the test suite, the fuzzer, sanitizer runs against the C ABI and the
+benchmarks in [docs/benchmarks.md](docs/benchmarks.md).
+
 The first public release is a single commit. Later changes are recorded commit
 by commit. [Platform support](#platform-support) says what has and has not
 been run on real hardware.
